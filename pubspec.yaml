@@ -1,0 +1,46 @@
+name: contact_app
+description: A modern, offline-first contact management app with Firebase backend, Cloudinary image hosting, and English/Arabic localization.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+
+  # Backend / data
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.4
+
+  # Local prefs (locale + theme choice only -- data itself lives in Firestore)
+  shared_preferences: ^2.2.3
+
+  # Connectivity awareness for the offline banner
+  connectivity_plus: ^6.0.5
+
+  # Image picking + Cloudinary upload + cached network display
+  image_picker: ^1.1.2
+  http: ^1.2.2
+  cached_network_image: ^3.4.1
+
+  # Calling / emailing via native apps
+  url_launcher: ^6.3.0
+
+  # State management
+  provider: ^6.1.2
+
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
